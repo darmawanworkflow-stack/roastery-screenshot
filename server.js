@@ -22,7 +22,6 @@ async function htmlToImage(html) {
     const buffer = await page.screenshot({
       type: 'png',
       fullPage: true,
-      clip: { x: 0, y: 0, width: 400, height: bodyHeight },
     });
 
     return buffer;
